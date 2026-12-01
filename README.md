@@ -111,3 +111,21 @@ Need to deterministically harden or lift legacy C/C++ codebases to **Safe Rust (
 Original code Copyright (c) 2005-2026 Lode Vandevenne.  
 Hardened & modernized by **CobolIQ / DecodeIQ High-Assurance Systems Team**.  
 Licensed under the zlib License (see [LICENSE](LICENSE)).
+
+---
+
+<!-- DECODEIQ_MCP_CTA_START -->
+## Run Decode.IQ Locally in Your IDE (Air-Gapped Docker & MCP)
+
+This repository was synthesized and verified by the **Decode.IQ / CobolIQ Deterministic CodeTruth Engine** - zero-LLM compiler synthesis with 100% execution parity and zero runtime lock-in.
+
+Deploy the same deterministic engine locally inside **VS Code, Cursor, Claude Code, or Antigravity** via the **Model Context Protocol (MCP)**:
+
+- **Legacy C / C++ -> Hardened Safe C:** In-place remediation of memory UB, signed-shift hazards, uninitialized stack allocations, and dangling frees.
+- **Legacy C / C++ -> 100% Safe Rust (#![forbid(unsafe_code)]) & Pure Safe Go:** Full project lifting with zero raw pointers.
+- **IBM i (AS/400) RPG III / IV / Free-Form -> Safe Rust or FastAPI:** One-command Linux migration (decodeiq move --rpg-directory ./src --for-run-linux --on-port=8888).
+- **Mainframe COBOL & Copybooks:** Deterministic parity audits, RAM layout inspection, formula lineage, and microservice generation.
+
+**Deployment:** 100% Air-Gapped Local Docker Container | Flat Monthly Team License (Unlimited Local Runs, Zero Token Costs)  
+**Portal & Enterprise Access:** [https://coboliq.com](https://coboliq.com) | Direct Engineering Contact: sales@coboliq.com
+<!-- DECODEIQ_MCP_CTA_END -->
